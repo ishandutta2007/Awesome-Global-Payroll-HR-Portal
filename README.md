@@ -126,22 +126,22 @@ Thank you for exploring this curated list! 🙏 If you found it helpful, please 
 
 ## 🛠️ Open-Source GitHub Projects
 
-- **[Odoo Payroll](https://github.com/odoo/odoo)** [![GitHub stars](https://img.shields.io/github/stars/odoo/odoo?style=social&color=white)](https://github.com/odoo/odoo/stargazers)  
+- **[Odoo Payroll](https://github.com/odoo/odoo)** [![GitHub_Stars](https://img.shields.io/github/stars/odoo/odoo?style=social&color=white)](https://github.com/odoo/odoo/stargazers)  
   **ERP-integrated payroll** with **25 pre-configured localizations** and automatic tax rule application on installation; multi-company configuration supports different localizations per entity. **Best for**: organisations already on Odoo wanting payroll localization without separate HRMS procurement.
 
-- **[Frappe HR](https://github.com/frappe/hrms)** [![GitHub stars](https://img.shields.io/github/stars/frappe/hrms?style=social&color=white)](https://github.com/frappe/hrms/stargazers)  
+- **[Frappe HR](https://github.com/frappe/hrms)** [![GitHub_Stars](https://img.shields.io/github/stars/frappe/hrms?style=social&color=white)](https://github.com/frappe/hrms/stargazers)  
   **The most mature open-source HR and payroll platform**—GPL-3.0. **Portal features**: employee self-service, leaves, check-ins, and employee profiles via mobile app. **Payroll**: native payroll with salary structures and income tax slabs; **multi-currency payroll** with gross/net totals in both selected and company currency; `apply_regional_deductions` hook for localization apps. **Accounting**: connected accounting entries reconcile salary expenses without manual exports. **Pricing**: self-hosted free; **Frappe Cloud from $5/month**. **Best for**: organisations in the Frappe/ERPNext ecosystem wanting deep payroll with accounting integration.
 
-- **[Horilla HRMS](https://github.com/horilla-opensource/horilla)** [![GitHub stars](https://img.shields.io/github/stars/horilla-opensource/horilla?style=social&color=white)](https://github.com/horilla-opensource/horilla/stargazers)  
+- **[Horilla HRMS](https://github.com/horilla-opensource/horilla)** [![GitHub_Stars](https://img.shields.io/github/stars/horilla-opensource/horilla?style=social&color=white)](https://github.com/horilla-opensource/horilla/stargazers)  
   Open-source HRMS (LGPL-2.1) with v2 payroll engine, tax packs for India, US, and UK, batch runs, and automatic payslips. **Best for**: SMBs wanting payroll with country tax packs—accepting that tax rates must be checked against current law.
 
-- **[OrangeHRM](https://github.com/orangehrm/orangehrm)** [![GitHub stars](https://img.shields.io/github/stars/orangehrm/orangehrm?style=social&color=white)](https://github.com/orangehrm/orangehrm/stargazers)  
+- **[OrangeHRM](https://github.com/orangehrm/orangehrm)** [![GitHub_Stars](https://img.shields.io/github/stars/orangehrm/orangehrm?style=social&color=white)](https://github.com/orangehrm/orangehrm/stargazers)  
   **Widely adopted open-source HRMS** (GPL-2.0) providing employee information management, leave/time-off tracking, attendance, recruitment, and performance modules, extensible with payroll connectors. **Best for**: SMBs and mid-sized teams seeking a battle-tested, self-hosted HR portal.
 
-- **[Euron Open HRMS](https://github.com/euron-sde-team/euron-open-hrms)** [![GitHub stars](https://img.shields.io/github/stars/euron-sde-team/euron-open-hrms?style=social&color=white)](https://github.com/euron-sde-team/euron-open-hrms/stargazers)  
+- **[Euron Open HRMS](https://github.com/euron-sde-team/euron-open-hrms)** [![GitHub_Stars](https://img.shields.io/github/stars/euron-sde-team/euron-open-hrms?style=social&color=white)](https://github.com/euron-sde-team/euron-open-hrms/stargazers)  
   **MIT-licensed, multi-tenant HRMS**—**24 built-in country packs** (India, US, and UK in depth) plus a generic engine making **119 countries selectable**. **Portal features**: employee self-service portal, self-onboarding, documents, exits, performance, and attendance. **Payroll features**: country rule packs, salary structures with CTC conventions, professional tax, gratuity, exit pay proration, salary-sheet import, payslip PDFs with QR verification, pay-run history, emailed payslips. **Security**: AES-256-GCM per field, per-workspace data keys wrapped by KMS, crypto-shredding on purge. **Deployment**: Terraform provisions AWS (VPC, RDS, KMS, SES, ECS Fargate) in one command. **Best for**: organisations wanting a self-hosted, multi-tenant HRMS with broad country-pack coverage.
 
-- **[Open-HR](https://github.com/ishandutta2007/open-hr)** [![GitHub stars](https://img.shields.io/github/stars/ishandutta2007/open-hr?style=social&color=white)](https://github.com/ishandutta2007/open-hr/stargazers)  
+- **[Open-HR](https://github.com/ishandutta2007/open-hr)** [![GitHub_Stars](https://img.shields.io/github/stars/ishandutta2007/open-hr?style=social&color=white)](https://github.com/ishandutta2007/open-hr/stargazers)  
   **Early-stage MIT-licensed global HR and payroll platform**—explicitly positioned as an **open-source equivalent of Deel, Rippling, ADP, Remote, Papaya Global, Gusto, and Oyster HR**. **Planned features**: global payroll with multi-currency and automated tax calculations, benefits administration, hiring and onboarding, time and attendance, and AI-powered HR. **Tech stack**: React/TypeScript/Tailwind frontend; Node.js/NestJS/PostgreSQL backend; Python/TensorFlow/PyTorch for AI. **Status**: **pre-launch**; **not production-ready**.
 
 
